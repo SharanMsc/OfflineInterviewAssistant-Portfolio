@@ -2,6 +2,13 @@
 
 An offline-first Android app for studying interview notes, practising questions, and tracking what needs another review. Built by Sharan S with Kotlin and Jetpack Compose.
 
+## Screenshots
+
+| Home | Practice |
+| --- | --- |
+| <img src="docs/screenshots/home.png" alt="Home dashboard" width="220"> | <img src="docs/screenshots/01_home_screen.png" alt="Interview practice screen" width="220"> |
+
+
 ## What you can do
 
 - Import Markdown notes and browse them by topic.
