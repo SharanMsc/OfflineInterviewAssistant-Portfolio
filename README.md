@@ -40,7 +40,7 @@ The core study and practice flows run on-device. Mock interviews use manual self
 ## Run locally
 
 1. Open the project in Android Studio and install Android SDK 35.
-2. Add a sample Markdown file at `app/src/main/assets/study_memory.md` before building. First-launch onboarding reads this file.
+2. The sample study notes are bundled with the app and loaded during first-launch onboarding.
 3. Sync Gradle and run the `app` configuration on an emulator or device with API 26 or later.
 4. Complete the initial import, then open **Study** or **Practice**.
 
