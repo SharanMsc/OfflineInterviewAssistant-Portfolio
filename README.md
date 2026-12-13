@@ -2,12 +2,20 @@
 
 An offline-first Android app for studying interview notes, practising questions, and tracking what needs another review. Built by Sharan S with Kotlin and Jetpack Compose.
 
+
 ## Screenshots
 
-| Home | Practice |
-| --- | --- |
-| <img src="docs/screenshots/Offline Interview Assistant Showcase.png" alt="Showcase" width="220"> | <img src="docs/screenshots/01_home_screen.png" alt="Home screen" width="220"> | <img src="docs/screenshots/02_learn_screen.png" alt="Learn screen" width="220"> | <img src="docs/screenshots/03_topic_detail_screen.png" alt="Topic Details screen" width="220"> | <img src="docs/screenshots/05_mock_interview_session.png" alt="Mock Interview screen" width="220"> |
+<p align="center">
+  <img src="docs/screenshots/Offline%20Interview%20Assistant%20Showcase.png" alt="Offline Interview Assistant showcase" width="720">
+</p>
 
+| Home | Learn |
+| --- | --- |
+| <img src="docs/screenshots/01_home_screen.png" alt="Home screen" width="240"> | <img src="docs/screenshots/02_learn_screen.png" alt="Learn screen" width="240"> |
+
+| Topic Details | Mock Interview |
+| --- | --- |
+| <img src="docs/screenshots/03_topic_detail_screen.png" alt="Topic details screen" width="240"> | <img src="docs/screenshots/05_mock_interview_session.png" alt="Mock interview screen" width="240"> |
 
 ## What you can do
 
