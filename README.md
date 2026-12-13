@@ -6,7 +6,7 @@ An offline-first Android app for studying interview notes, practising questions,
 
 | Home | Practice |
 | --- | --- |
-| <img src="docs/screenshots/Offline Interview Assistant Showcase.png" alt="Showcase" width="220"> | <img src="docs/screenshots/01_home_screen.png" alt="Home screen" width="220"> |<img src="docs/screenshots/02_learn_screen.png" alt="Learn screen" width="220"> |<img src="docs/screenshots/03_topic_detail_screen.png" alt="Topic Details screen" width="220"> |<img src="docs/screenshots/05_mock_interview_session.png" alt="Mock Interview screen" width="220"> |
+| <img src="docs/screenshots/Offline Interview Assistant Showcase.png" alt="Showcase" width="220"> | <img src="docs/screenshots/01_home_screen.png" alt="Home screen" width="220"> | <img src="docs/screenshots/02_learn_screen.png" alt="Learn screen" width="220"> | <img src="docs/screenshots/03_topic_detail_screen.png" alt="Topic Details screen" width="220"> | <img src="docs/screenshots/05_mock_interview_session.png" alt="Mock Interview screen" width="220"> |
 
 
 ## What you can do
